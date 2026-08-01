@@ -1,0 +1,25 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Embeddings cache (regenerate with link.py)
+data/embeddings.pkl
+data/embeddings.json
+
+# Large or private captures (keep structure via .gitkeep)
+raw/files/*
+!raw/files/.gitkeep
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
